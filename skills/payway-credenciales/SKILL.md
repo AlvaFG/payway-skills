@@ -16,7 +16,8 @@ En la carpeta del proyecto, sin pisar uno que ya exista:
 grep -qxF '.env' .gitignore 2>/dev/null || echo '.env' >> .gitignore
 [ -e .env ] || (umask 077; printf '%s\n' 'PAYWAY_BASEPATH=' 'PAYWAY_PUBLIC_KEY=' 'PAYWAY_PRIVATE_KEY=' \
   'PAYWAY_CLIENT_ID=' 'PAYWAY_CLIENT_SECRET=' > .env)
-git check-ignore .env   # tiene que responder ".env"
+# Tiene que responder ".env"
+git check-ignore .env
 ```
 
 Si el proyecto ya tiene su forma de manejar secretos (gestor de secretos, variables del hosting), usar esa.

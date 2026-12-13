@@ -1,6 +1,6 @@
 # payway-skills
 
-Skills para agentes de código (Claude Code y compatibles con `SKILL.md`) sobre la integración de **Payway**
+Skills para agentes de código compatibles con `SKILL.md` sobre la integración de **Payway**
 (Argentina): **Pagos online** y **Terminal integrada por API**. Una skill por tema, para que no se pierda detalle.
 
 > **No es un proyecto oficial de Payway** ni está respaldado por Payway. Está escrito a partir de su documentación
@@ -9,14 +9,31 @@ Skills para agentes de código (Claude Code y compatibles con `SKILL.md`) sobre 
 
 ## Instalar
 
-En Claude Code:
+Con [`skills`](https://github.com/vercel-labs/skills) (necesita Node), para cualquier agente compatible:
+
+```bash
+# Elegir qué skills, para qué agentes y dónde (pregunta todo)
+npx skills add AlvaFG/payway-skills
+
+# Instalar todas las skills
+npx skills add AlvaFG/payway-skills --skill '*'
+
+# Instalar una sola
+npx skills add AlvaFG/payway-skills --skill payway-overview
+
+# Instalar para todos tus proyectos, no solo el actual
+npx skills add AlvaFG/payway-skills -g
+```
+
+En Claude Code también se puede instalar como plugin:
 
 ```
+# Agregar el repo como marketplace
 /plugin marketplace add AlvaFG/payway-skills
+
+# Instalar el plugin
 /plugin install payway-skills@payway-skills
 ```
-
-O copiando las carpetas: `cp -r skills/* ~/.claude/skills/`
 
 ## Skills
 
@@ -32,7 +49,9 @@ Empezar por `payway-overview`, que indica cuál usar.
 `cobertura.json` asigna cada página y cada operación de la API oficial a una skill.
 
 ```
-node scripts/verificar.mjs    # Node 20+, sin dependencias
+# Node 20+, sin dependencias
+node scripts/verificar.mjs
+
 node --test scripts/*.test.mjs
 ```
 
