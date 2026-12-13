@@ -1,0 +1,1 @@
+{ "name": "payway-skills", "owner": { "name": "AlvaFG" }, "plugins": [ { "name": "payway-skills", "source": "./", "description": "Skills no oficiales para integrar Payway (Argentina)" } ] }

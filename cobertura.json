@@ -1,0 +1,215 @@
+{
+  "paginas": {
+    "pagos-online/overview": {
+      "skill": "payway-overview",
+      "hash": "6845f15bb8dd92efa2d50a52edcccd5de9685c7713097a8b9cd3fc289b88f901"
+    },
+    "pagos-online/requisitos-tecnicos": {
+      "skill": "payway-online-tokenizacion",
+      "hash": "c1c274b0befaa3b7320cc84ad710518a73caa4bccbf1b31d43518e3fa9328580"
+    },
+    "pagos-online/diagramas-de-secuencia": {
+      "skill": "payway-online-pagos",
+      "hash": "1af402453fbe3c7f8e87df29380588b39b6f69011167ca0bc8db172cf246b8a3"
+    },
+    "pagos-online/crear-orden-interna": {
+      "skill": "payway-online-pagos",
+      "hash": "1fdb11954e84ddb84356538ba9e147e70e17630a3c440b8dc6e7a091bc4b7d2f"
+    },
+    "pagos-online/capturar-datos": {
+      "skill": "payway-online-tokenizacion",
+      "hash": "a82685b516074b15b13d115224481b9fffb301397839f0c5e29a616a05627790"
+    },
+    "pagos-online/validar-en-backend": {
+      "skill": "payway-online-pagos",
+      "hash": "de3a8843399d94181e188a0e885dd57d7f9e6350952e312be7eaf959a483366a"
+    },
+    "pagos-online/ejecutar-pago": {
+      "skill": "payway-online-pagos",
+      "hash": "13920f19aabaecfa5b2b68215a739aa4d497570d05e316df28529f7a3c3b0251"
+    },
+    "pagos-online/procesar-respuesta": {
+      "skill": "payway-online-pagos",
+      "hash": "b1ff742728ce19c4e20cbb1fea317125b4d95dafa88a457a054ac1a8576a0941"
+    },
+    "pagos-online/responder-al-usuario": {
+      "skill": "payway-online-pagos",
+      "hash": "c7ddb7d6b7bc2f2071791a35e2b52b88a27152475a4c69feb0eaa9d2dc8a41c1"
+    },
+    "pagos-online/transaccion-distribuida": {
+      "skill": "payway-online-pago-distribuido",
+      "hash": "6cdd306db59f1d1999ac0d3cc779693f5d2cbb1fd7d204f8765e4f58ea9f8c1a"
+    },
+    "pagos-online/preautorizacion": {
+      "skill": "payway-online-preautorizacion",
+      "hash": "7a166aec3a97a9bb5a64398458eac95de1020559e4cf1e1857aab10e89825521"
+    },
+    "pagos-online/tokenizacion-payway": {
+      "skill": "payway-online-tarjetas-guardadas",
+      "hash": "ef301ee52c2abfd2bbbba0c96dc5296b8b1c8244ff17d67c213e1a484bbaf573"
+    },
+    "pagos-online/payfac": {
+      "skill": "payway-online-agregador",
+      "hash": "5f288bc2830e51a6c3ab93457778e49b98a1a60f0b2fae00cae4412ad12e6ebd"
+    },
+    "pagos-online/anulacion": {
+      "skill": "payway-online-operaciones",
+      "hash": "6852ba492a7cdd214f5d9811988874cb7a7477809dad797536948468b4a21c46"
+    },
+    "pagos-online/devolucion": {
+      "skill": "payway-online-operaciones",
+      "hash": "36e6d5b5fafdf5d98248b9de2f0520919ad9c3541dbc45ac239c02aac689c04e"
+    },
+    "pagos-online/casos-de-prueba": {
+      "skill": "payway-online-pruebas-produccion",
+      "hash": "b624871a577f286bf48928fa52575a922cd5a752cc230c76c6c1e00784cfe104"
+    },
+    "pagos-online/tarjetas-de-prueba": {
+      "skill": "payway-online-pruebas-produccion",
+      "hash": "e1ce0033ab3f6da6a91a04da2e200fe54054870e5164863b15788823b77d6f95"
+    },
+    "pagos-online/medios-de-pago": {
+      "skill": "payway-online-pagos",
+      "hash": "c4a4813b3befa79ef38b02d335032de711f0745a5edbdaf457a48b8364ac5a4e"
+    },
+    "pagos-online/errores": {
+      "skill": "payway-online-pruebas-produccion",
+      "hash": "d2002fd14d5ec228f504b3c30b58d5086a918d23971b69b140ea99e91db475cd"
+    },
+    "pagos-online/despliegue": {
+      "skill": "payway-online-pruebas-produccion",
+      "hash": "0ab2c1cb0926d2428b1207ca36998aa01d09a8b11017aa6bc32c86ba8d8d9ab3"
+    },
+    "pagos-online/cierre-de-lote": {
+      "skill": "payway-online-operaciones",
+      "hash": "9fa64077af727bed5703538eecfe7ab373eec004144f0be4d14d80062bef1623"
+    },
+    "pagos-online/estado-de-transacciones": {
+      "skill": "payway-online-pagos",
+      "hash": "0311e3ccf16215f3b3a7358ef50aa658a31ddab4186c8e74f1a33a91c9b76482"
+    },
+    "pagos-online/glosario": {
+      "skill": "payway-overview",
+      "hash": "c0b629f899947cfa0e9305675fd12cfb2ae2b8c2342f42be4ecc0754d88b2454"
+    },
+    "terminal-integrada-api/overview": {
+      "skill": "payway-overview",
+      "hash": "0e5f6923c5d2f9440141897d016982395d5e7f526406f9587545af7c8e10c18b"
+    },
+    "terminal-integrada-api/requisitos-tecnicos": {
+      "skill": "payway-presencial-autenticacion",
+      "hash": "dcf46ba07b46dc5dd0cf67706ea7f87b8e1e3043fdf5fcd96b22c678665e8b3a"
+    },
+    "terminal-integrada-api/diagramas-de-secuencia": {
+      "skill": "payway-presencial-cobros",
+      "hash": "233e3a62c55395c21e9179607378ddae25c52e380b00bbd59cddd8918a5cb23c"
+    },
+    "terminal-integrada-api/obtener-token": {
+      "skill": "payway-presencial-autenticacion",
+      "hash": "f045ba6a35a4933f1d97ad5f54112f6c64720747cd09670d11e6d79cd0fabea7"
+    },
+    "terminal-integrada-api/iniciar-pago": {
+      "skill": "payway-presencial-cobros",
+      "hash": "6b79ee1d9fb5e1c2372a7b9a717763493691388cddf56dd26f6bd5cc833ee368"
+    },
+    "terminal-integrada-api/consultar-estado": {
+      "skill": "payway-presencial-cobros",
+      "hash": "ef2d086891dde22e31da1a9ebf080e1558430eb303b1ad8b78a899fb187cd20a"
+    },
+    "terminal-integrada-api/realizar-el-cobro": {
+      "skill": "payway-presencial-cobros",
+      "hash": "1e6378265190ac32e28ffa68f4cc04451204f7f3844c7c195113cf7b5d41dc23"
+    },
+    "terminal-integrada-api/extra-cash": {
+      "skill": "payway-presencial-adicionales",
+      "hash": "9df490b891acd07abc5dfc3ecd88a800f8b1df2b060c4de9b2be3d106736d4e4"
+    },
+    "terminal-integrada-api/propina": {
+      "skill": "payway-presencial-adicionales",
+      "hash": "5e0d1688aafd8295f627d03a90909b4a11777c16a55f8b9ee70a9cc3670d6191"
+    },
+    "terminal-integrada-api/multiestablecimiento": {
+      "skill": "payway-presencial-adicionales",
+      "hash": "4fc234f6145c40d718b206c2bae0b12c1c134b14f7cac28fc45aba2931eb5c38"
+    },
+    "terminal-integrada-api/consultar-pagos": {
+      "skill": "payway-presencial-cobros",
+      "hash": "aef2a144e77d18485c5faf47254b9b192fbeb012950a13315b659533d885b3f3"
+    },
+    "terminal-integrada-api/cancelar-pago": {
+      "skill": "payway-presencial-cobros",
+      "hash": "252d5e2ab12d7e35b71c6321a986301c4f1b6cb0ee927ae47c319ab52b9c47fc"
+    },
+    "terminal-integrada-api/anular-devolver-pago-referenciado": {
+      "skill": "payway-presencial-devoluciones",
+      "hash": "94549d45aec772431f446b4d81894884788607d095cd5d68888dc9fb79456eff"
+    },
+    "terminal-integrada-api/devolver-pago-no-referenciado": {
+      "skill": "payway-presencial-devoluciones",
+      "hash": "6953d3e6b1f160e93beaa2c4d7d609df990d48c44614dde90f1aaaed69e869b7"
+    },
+    "terminal-integrada-api/cierre-de-lote": {
+      "skill": "payway-presencial-cierre-de-lote",
+      "hash": "e04b6b9348d1d6abaf68336c2fd64e03f402d787590625713d4f0f16f80fda5a"
+    },
+    "terminal-integrada-api/casos-de-prueba": {
+      "skill": "payway-presencial-pruebas-produccion",
+      "hash": "2214b7bbfaaa3f881fede408c569dc1a1cc9bceb068997cd915f76acfdd67324"
+    },
+    "terminal-integrada-api/Errores": {
+      "skill": "payway-presencial-pruebas-produccion",
+      "hash": "05813ae09c9b8e41bfa8494ddfc3ea805696d96aea1a369139482e3c0242b7a2"
+    },
+    "terminal-integrada-api/despliegue": {
+      "skill": "payway-presencial-pruebas-produccion",
+      "hash": "cb6c2ffc4a049a1c7c9f13ec492970c3be1486d9a05f7bc3470f0a3ccfb2e34d"
+    },
+    "terminal-integrada-api/glosario": {
+      "skill": "payway-overview",
+      "hash": "fdb5028f3182dd6b941312cae8298d861a411e13b80684e8fdff4e063cce6983"
+    }
+  },
+  "operaciones": {
+    "pagos-online payway-gateway-api POST /tokens": "payway-online-tokenizacion",
+    "pagos-online payway-gateway-api GET /payments": "payway-online-pagos",
+    "pagos-online payway-gateway-api POST /payments": "payway-online-pagos",
+    "pagos-online payway-gateway-api DELETE /cardtokens/{token}": "payway-online-tarjetas-guardadas",
+    "pagos-online payway-gateway-api GET /payments/{payment_id}": "payway-online-pagos",
+    "pagos-online payway-gateway-api PUT /payments/{payment_id}": "payway-online-pagos",
+    "pagos-online payway-gateway-api GET /usersite/{id}/cardtokens": "payway-online-tarjetas-guardadas",
+    "pagos-online payway-gateway-api POST /payments/{payment_id}/refunds": "payway-online-operaciones",
+    "pagos-online payway-gateway-api DELETE /payments/{payment_id}/refunds/{refund_id}": "payway-online-operaciones",
+    "terminal-integrada-api oauth-api GET /oauth/accesstoken": "payway-presencial-autenticacion",
+    "terminal-integrada-api payments POST /payments": "payway-presencial-cobros",
+    "terminal-integrada-api payments GET /echo/{value}": "payway-presencial-autenticacion",
+    "terminal-integrada-api payments GET /health/liveness": "payway-presencial-autenticacion",
+    "terminal-integrada-api payments POST /payments/searches": "payway-presencial-cobros",
+    "terminal-integrada-api payments GET /payments/{payment_id}": "payway-presencial-cobros",
+    "terminal-integrada-api payments PUT /payments/{payment_id}/cancellations": "payway-presencial-cobros",
+    "terminal-integrada-api refunds POST /refunds": "payway-presencial-devoluciones",
+    "terminal-integrada-api refunds GET /echo/{value}": "payway-presencial-autenticacion",
+    "terminal-integrada-api refunds GET /health/liveness": "payway-presencial-autenticacion",
+    "terminal-integrada-api refunds POST /refunds/searches": "payway-presencial-devoluciones",
+    "terminal-integrada-api refunds GET /refunds/{refund_id}": "payway-presencial-devoluciones",
+    "terminal-integrada-api refunds PUT /refunds/{refund_id}/cancellations": "payway-presencial-devoluciones",
+    "terminal-integrada-api reversals POST /reversals": "payway-presencial-devoluciones",
+    "terminal-integrada-api reversals GET /echo/{message}": "payway-presencial-autenticacion",
+    "terminal-integrada-api reversals GET /health/liveness": "payway-presencial-autenticacion",
+    "terminal-integrada-api reversals POST /reversals/searches": "payway-presencial-devoluciones",
+    "terminal-integrada-api reversals GET /reversals/{payment_id}": "payway-presencial-devoluciones",
+    "terminal-integrada-api reversals PUT /reversals/{payment_id}/cancellations": "payway-presencial-devoluciones",
+    "terminal-integrada-api settlements POST /settlements": "payway-presencial-cierre-de-lote",
+    "terminal-integrada-api settlements GET /echo/{message}": "payway-presencial-autenticacion",
+    "terminal-integrada-api settlements GET /health/liveness": "payway-presencial-autenticacion",
+    "terminal-integrada-api settlements POST /settlements/searches": "payway-presencial-cierre-de-lote",
+    "terminal-integrada-api settlements GET /settlements/{settlement_id}": "payway-presencial-cierre-de-lote"
+  },
+  "especificaciones": {
+    "pagos-online/payway-gateway-api": "da3bb961de90d7891f14d59b0708f1582607d13ed347e618adf392a0d07e6dbc",
+    "terminal-integrada-api/oauth-api": "d9c193b03538daac64c5b2270a5a5ad12bfa356cd9d0d871abf3fc55ae46ebe3",
+    "terminal-integrada-api/payments": "546d44001655c4da1252b49c2aef0982d1019a80b88c741fe123f5cc71d49d30",
+    "terminal-integrada-api/refunds": "a40a5a1988e9083f7ed9f75b8810e22f2f92668eedbbe0724a1442d9d17454f1",
+    "terminal-integrada-api/reversals": "af699b626299109145249c4fcc37effeb9b010407cc50348523afd1e94fa6f91",
+    "terminal-integrada-api/settlements": "475e07836ff229ca04d7764904d5bf7222fc533bd849a2a80b4576cfcab788cb"
+  }
+}
